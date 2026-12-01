@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <title>DeskHalo — Trợ lý Email AI cục bộ</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+      color: #1f2328;
+      background: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e6edf3; background: #0d1117; }
+      .card { background: #161b22; border-color: #30363d; }
+      a { color: #58a6ff; }
+    }
+    h1 { font-size: 28px; margin: 0 0 8px; }
+    h2 { font-size: 18px; margin: 28px 0 8px; }
+    p, li { font-size: 15px; }
+    .muted { opacity: 0.78; }
+    .card {
+      border: 1px solid #d0d7de;
+      border-radius: 8px;
+      padding: 18px 20px;
+      margin: 20px 0;
+      background: #f6f8fa;
+    }
+    a { color: #0969da; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #d0d7de; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>DeskHalo — Trợ lý Email AI</h1>
+    <p class="muted">Ứng dụng trợ lý email chạy cục bộ trên máy tính cá nhân giúp phân loại hộp thư, trích xuất deadline công việc và đồng bộ lịch nhắc việc.</p>
+  </header>
+
+  <main>
+    <div class="card">
+      <h2>Tính năng chính</h2>
+      <ul>
+        <li>Tự động phân loại email quan trọng (<code>AI/Urgent-Deadline</code>, <code>AI/Action-Required</code>, <code>AI/Meeting</code>, <code>AI/Finance</code>).</li>
+        <li>Trích xuất hạn chót, công việc và theo dõi chuỗi email ngay trên máy tính người dùng (SQLite cục bộ).</li>
+        <li>Đồng bộ công việc được bạn duyệt lên Google Calendar &amp; Google Tasks.</li>
+        <li>Gửi nhắc việc qua Windows Toast, Telegram hoặc ntfy để không bỏ lỡ deadline.</li>
+      </ul>
+    </div>
+
+    <h2>Quyền truy cập Google API được sử dụng</h2>
+    <p>DeskHalo chỉ yêu cầu quyền Google OAuth để phục vụ các chức năng bạn chủ động kích hoạt trong ứng dụng chạy trên chính máy tính của bạn:</p>
+    <ul>
+      <li><strong>Gmail:</strong> đọc email gần đây để trích xuất công việc, gắn nhãn <code>AI/*</code> và tạo thư nháp (Draft — không bao giờ tự gửi thư).</li>
+      <li><strong>Google Calendar &amp; Google Tasks:</strong> đồng bộ công việc và kiểm tra khung giờ trống khi lên lịch họp.</li>
+    </ul>
+  </main>
+
+  <footer>
+    <p>
+      <a href="./privacy.html">Chính sách quyền riêng tư (Privacy Policy)</a>
+      &nbsp;·&nbsp;
+      Hỗ trợ: <a href="mailto:skeletonboy908@gmail.com">skeletonboy908@gmail.com</a>
+    </p>
+  </footer>
+</body>
+</html>
